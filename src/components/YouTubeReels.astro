@@ -2,21 +2,13 @@
 ---
 
 <!-- YouTube Shorts / Reels Section -->
-<section class="py-20 bg-slate-950 text-white relative overflow-hidden">
-    <!-- Ambient grid and background accents -->
-    <div class="absolute inset-0 bg-gradient-to-b from-slate-900 to-slate-950 z-0"></div>
-    <div class="absolute -top-40 -right-40 w-96 h-96 bg-red-600/10 rounded-full blur-3xl z-0"></div>
-    <div class="absolute -bottom-40 -left-40 w-96 h-96 bg-tech-blue/10 rounded-full blur-3xl z-0"></div>
-
-    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="flex flex-col md:flex-row md:items-end justify-between mb-12">
+<section class="py-20 lg:py-24 bg-canvas border-b border-slate-200/80 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12 reveal">
             <div>
-                <span class="inline-flex items-center gap-1.5 bg-red-500/15 text-red-400 text-xs font-bold uppercase tracking-widest px-4 py-1.5 rounded-full border border-red-500/30 mb-4">
-                    <span class="w-2 h-2 rounded-full bg-red-500 animate-pulse"></span>
-                    YouTube Stories
-                </span>
-                <h2 class="text-3xl font-bold tracking-tight sm:text-4xl text-white">Watch Our Reels</h2>
-                <p class="text-slate-400 mt-2 text-lg font-light max-w-xl">
+                <p class="eyebrow mb-3">Video Briefings · YouTube</p>
+                <h2 class="heading-display text-3xl sm:text-4xl lg:text-[2.75rem] text-ink">Watch Our Reels</h2>
+                <p class="text-slate-600 mt-3 text-base max-w-xl leading-relaxed">
                     Rapid-fire facts, local community stories, and debunked myths straight from our YouTube channel.
                 </p>
             </div>
@@ -24,9 +16,9 @@
                 href="https://www.youtube.com/@TomorrowBeginsHere" 
                 target="_blank" 
                 rel="noopener noreferrer" 
-                class="no-external-icon mt-4 md:mt-0 inline-flex items-center gap-2 px-5 py-2.5 bg-red-600 hover:bg-red-700 text-white font-bold rounded-xl text-sm transition-all duration-300 shadow-lg hover:shadow-red-600/20 hover:scale-105"
+                class="no-external-icon inline-flex items-center gap-2.5 px-5 py-2.5 bg-ink hover:bg-tech-blue text-white font-semibold rounded-lg text-sm transition-colors duration-200 self-start md:self-auto"
             >
-                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                <svg class="w-4 h-4 text-red-400" fill="currentColor" viewBox="0 0 24 24">
                     <path d="M23.498 6.163a3.003 3.003 0 0 0-2.11-2.11C19.517 3.545 12 3.545 12 3.545s-7.517 0-9.388.508a3.003 3.003 0 0 0-2.11 2.11C0 8.033 0 12 0 12s0 3.967.502 5.837a3.003 3.003 0 0 0 2.11 2.11c1.871.508 9.388.508 9.388.508s7.517 0 9.388-.508a3.003 3.003 0 0 0 2.11-2.11C24 15.967 24 12 24 12s0-3.967-.502-5.837zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
                 </svg>
                 Subscribe on YouTube
@@ -36,25 +28,25 @@
         <!-- Reels Horizontal Scroll -->
         <div class="relative group/scroll">
             <!-- Navigation buttons (hidden on mobile) -->
-            <button id="scroll-prev-btn" class="hidden md:flex absolute -left-6 top-1/2 -translate-y-1/2 w-12 h-12 rounded-full bg-slate-800/80 hover:bg-slate-700 border border-slate-700 text-white items-center justify-center z-20 cursor-pointer shadow-lg transition-all hover:scale-110 active:scale-95" aria-label="Scroll left">
-                <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M15 19l-7-7 7-7" /></svg>
+            <button id="scroll-prev-btn" class="hidden md:flex absolute -left-5 top-1/2 -translate-y-1/2 w-11 h-11 rounded-lg bg-white hover:bg-ice-soft border border-slate-200 hover:border-tech-blue/40 text-ink items-center justify-center z-20 cursor-pointer shadow-md transition-colors" aria-label="Scroll left">
+                <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" /></svg>
             </button>
-            <button id="scroll-next-btn" class="hidden md:flex absolute -right-6 top-1/2 -translate-y-1/2 w-12 h-12 rounded-full bg-slate-800/80 hover:bg-slate-700 border border-slate-700 text-white items-center justify-center z-20 cursor-pointer shadow-lg transition-all hover:scale-110 active:scale-95" aria-label="Scroll right">
-                <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7" /></svg>
+            <button id="scroll-next-btn" class="hidden md:flex absolute -right-5 top-1/2 -translate-y-1/2 w-11 h-11 rounded-lg bg-white hover:bg-ice-soft border border-slate-200 hover:border-tech-blue/40 text-ink items-center justify-center z-20 cursor-pointer shadow-md transition-colors" aria-label="Scroll right">
+                <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" /></svg>
             </button>
 
             <!-- Scroll Wrapper -->
             <div 
                 id="reels-container" 
-                class="flex gap-6 overflow-x-auto pb-6 scroll-smooth scroll-snap-x snap-mandatory"
+                class="flex gap-5 overflow-x-auto pb-4 scroll-smooth scroll-snap-x snap-mandatory"
                 style="scrollbar-width: none; -ms-overflow-style: none;"
             >
-                <!-- Loading Skeletons (Shimmer) -->
+                <!-- Loading Skeletons (Light Shimmer) -->
                 {Array.from({ length: 5 }).map(() => (
-                    <div class="flex-shrink-0 w-[240px] sm:w-[260px] aspect-[9/16] rounded-3xl border border-slate-800 flex flex-col justify-end p-6 skeleton-shimmer">
-                        <div class="w-12 h-12 rounded-full bg-slate-700/50 mb-4 mx-auto"></div>
-                        <div class="h-4 bg-slate-700/50 rounded w-3/4 mb-2 mx-auto"></div>
-                        <div class="h-3 bg-slate-700/50 rounded w-1/2 mx-auto"></div>
+                    <div class="flex-shrink-0 w-[235px] sm:w-[255px] aspect-[9/16] rounded-2xl border border-slate-200/90 flex flex-col justify-end p-5 skeleton-shimmer-light">
+                        <div class="w-11 h-11 rounded-full bg-slate-300/60 mb-4 mx-auto"></div>
+                        <div class="h-3.5 bg-slate-300/60 rounded w-3/4 mb-2 mx-auto"></div>
+                        <div class="h-3 bg-slate-300/60 rounded w-1/2 mx-auto"></div>
                     </div>
                 ))}
             </div>
@@ -65,15 +57,15 @@
 <!-- Lightbox Modal -->
 <div 
     id="reels-lightbox" 
-    class="fixed inset-0 z-[9999] bg-slate-950/90 backdrop-blur-md opacity-0 pointer-events-none flex items-center justify-center p-4 transition-all duration-300"
+    class="fixed inset-0 z-[9999] bg-ink/90 backdrop-blur-md opacity-0 pointer-events-none flex items-center justify-center p-4 transition-all duration-300"
     role="dialog" 
     aria-modal="true"
 >
-    <button id="lightbox-close-btn" class="absolute top-6 right-6 w-12 h-12 rounded-full bg-slate-800/80 hover:bg-slate-700 text-white flex items-center justify-center cursor-pointer transition-transform hover:scale-110" aria-label="Close video">
-        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+    <button id="lightbox-close-btn" class="absolute top-6 right-6 w-11 h-11 rounded-lg bg-white/10 hover:bg-white/20 border border-white/15 text-white flex items-center justify-center cursor-pointer transition-colors" aria-label="Close video">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
     </button>
 
-    <div class="relative w-full max-w-[390px] aspect-[9/16] rounded-[2rem] overflow-hidden shadow-2xl border border-slate-800 bg-black">
+    <div class="relative w-full max-w-[390px] aspect-[9/16] rounded-2xl overflow-hidden shadow-2xl border border-white/15 bg-black">
         <iframe 
             id="lightbox-iframe" 
             class="absolute inset-0 w-full h-full"
@@ -111,7 +103,7 @@
                         
                         // Create button-card element
                         const card = document.createElement('button');
-                        card.className = "flex-shrink-0 w-[240px] sm:w-[260px] aspect-[9/16] rounded-3xl overflow-hidden relative group/card cursor-pointer border border-slate-900 hover:border-red-500/50 shadow-lg hover:shadow-red-500/10 hover:scale-[1.02] transition-all duration-300 snap-start text-left";
+                        card.className = "flex-shrink-0 w-[235px] sm:w-[255px] aspect-[9/16] rounded-2xl overflow-hidden relative group/card cursor-pointer border border-slate-900/15 hover:border-tech-blue/50 shadow-sm hover:shadow-xl transition-all duration-300 snap-start text-left bg-ink";
                         
                         const embedUrl = `https://www.youtube.com/embed/${video.id}?autoplay=1&rel=0`;
                         card.setAttribute('data-embed-url', embedUrl);
@@ -123,24 +115,21 @@
                             <img src="${thumbUrl}" alt="${video.title.replace(/"/g, '&quot;')}" class="absolute inset-0 w-full h-full object-cover group-hover/card:scale-105 transition-transform duration-500" loading="lazy" />
                             
                             <!-- Vignette Overlay -->
-                            <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/20 to-transparent z-10 opacity-90 group-hover/card:opacity-95 transition-opacity"></div>
+                            <div class="absolute inset-0 bg-gradient-to-t from-ink via-ink/60 to-transparent z-10 opacity-95 group-hover/card:opacity-100 transition-opacity"></div>
                             
-                            <!-- Red Play button for Reels -->
+                            <!-- Play button -->
                             <div class="absolute inset-0 flex items-center justify-center z-20">
-                                <div class="w-12 h-12 rounded-full bg-red-600/90 group-hover/card:bg-red-600 flex items-center justify-center shadow-lg transform transition-transform duration-300 group-hover/card:scale-110 group-hover/card:rotate-6">
-                                    <svg class="w-5 h-5 text-white ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                                <div class="w-12 h-12 rounded-full bg-white/95 group-hover/card:bg-ice text-ink flex items-center justify-center shadow-lg transform transition-all duration-300 group-hover/card:scale-110">
+                                    <svg class="w-5 h-5 ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
                                 </div>
                             </div>
                             
                             <!-- Title Overlay -->
                             <div class="absolute bottom-0 left-0 right-0 p-5 z-20">
-                                <div class="flex items-center gap-1.5 mb-2">
-                                    <span class="inline-block w-1.5 h-1.5 rounded-full bg-red-500 animate-pulse"></span>
-                                    <span class="text-[0.6rem] font-bold uppercase tracking-widest text-red-400">
-                                        ${isShort ? 'YouTube Short' : 'Video Story'}
-                                    </span>
+                                <div class="font-mono text-[0.65rem] uppercase tracking-[0.14em] text-ice/90 mb-1.5">
+                                    ${isShort ? 'YouTube Short' : 'Video Story'}
                                 </div>
-                                <h3 class="text-xs sm:text-sm font-bold text-white leading-snug line-clamp-3 group-hover/card:text-red-200 transition-colors">
+                                <h3 class="text-sm font-semibold text-white leading-snug line-clamp-3 group-hover/card:text-ice transition-colors">
                                     ${video.title}
                                 </h3>
                             </div>

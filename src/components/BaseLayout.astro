@@ -72,10 +72,10 @@ const canonicalUrl = `https://tomorrowbeginshere.com${Astro.url.pathname}`;
     <meta property="twitter:description" content={description} />
     <meta property="twitter:image" content={ogImage} />
     
-    <!-- Google Fonts (Outfit + DM Serif Display) -->
+    <!-- Google Fonts (Outfit + DM Serif Display + JetBrains Mono) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     
     <!-- View Transitions -->
     <ClientRouter />
@@ -90,7 +90,7 @@ const canonicalUrl = `https://tomorrowbeginshere.com${Astro.url.pathname}`;
       gtag('config', 'G-KBB8LTYE3S');
     </script>
 </head>
-<body class="min-h-screen flex flex-col bg-slate-50">
+<body class="min-h-screen flex flex-col bg-canvas text-ink">
     <!-- Reading Progress Bar -->
     <div id="reading-progress"></div>
     

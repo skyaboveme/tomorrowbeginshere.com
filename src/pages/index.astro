@@ -34,6 +34,56 @@ const schema = {
     }
   ]
 };
+
+const proofStats = [
+  {
+    value: "$15.5M/yr",
+    label: "Annual tax revenue per $1B invested",
+    detail: "Funds schools, roads & county services"
+  },
+  {
+    value: "< 0.5%",
+    label: "Share of U.S. freshwater used",
+    detail: "Across all data centers nationwide"
+  },
+  {
+    value: "< 50",
+    label: "Added students to local schools",
+    detail: "Vs. ~650 from a 500-home subdivision"
+  },
+  {
+    value: "~$78K",
+    label: "Average permanent facility salary",
+    detail: "High-skill local careers without moving away"
+  }
+];
+
+const pillars = [
+  {
+    index: "01",
+    tag: "Fundamentals",
+    title: "The Engine of Progress",
+    description: "Data centers are the quiet backbone of the 21st century—powering modern healthcare, rural broadband, banking, and next-generation AI.",
+    href: "/what-is-a-data-center",
+    cta: "Learn the Basics"
+  },
+  {
+    index: "02",
+    tag: "Verification",
+    title: "Myth vs. Reality",
+    description: "Examine verifiable, primary-source facts on closed-loop water usage, ERCOT grid stability, and property tax impacts.",
+    href: "/myth-vs-reality",
+    cta: "See the Facts"
+  },
+  {
+    index: "03",
+    tag: "Community",
+    title: "Local Opportunity",
+    description: "Explore how thoughtfully sited infrastructure in Bastrop County strengthens schools, lowers residential tax pressure, and opens durable careers.",
+    href: "/bastrop-county-story",
+    cta: "Explore Our Future"
+  }
+];
 ---
 
 <BaseLayout 
@@ -41,112 +91,134 @@ const schema = {
     description="Discover how data centers are transforming rural communities like Bastrop County, Texas, with jobs, tax revenue, and next-generation infrastructure."
     schema={schema}
 >
-    <!-- Hero Section -->
-    <section class="relative bg-slate-900 overflow-hidden">
-        <!-- Animated background (Ken Burns zoom) -->
-        <div class="absolute inset-0 bg-gradient-to-br from-pine-green/90 to-tech-blue/90 z-10 mix-blend-multiply hero-overlay-animated"></div>
-        <div class="absolute inset-0 bg-[url('/images/hero-bg.png')] bg-cover bg-center z-0 opacity-60 hero-bg-animated"></div>
-        
-        <!-- Tech grid overlay -->
-        <div class="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDAiIGhlaWdodD0iNDAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxwYXRoIGQ9Ik0wIDBINDBWMHoiIGZpbGw9Im5vbmUiLz4KPHBhdGggZD0iTTAgNDBMMCAwTDQwIDBMMCAwIiBzdHJva2U9InJnYmEoMjU1LDI1NSwyNTUsMC4wNSkiIHN0cm9rZS13aWR0aD0iMSIvPgo8L3N2Zz4=')] z-10 opacity-40"></div>
-        
-        <!-- Floating particles -->
-        <div class="absolute inset-0 z-10 overflow-hidden pointer-events-none">
-            <div class="particle"></div>
-            <div class="particle"></div>
-            <div class="particle"></div>
-            <div class="particle"></div>
-            <div class="particle"></div>
-            <div class="particle"></div>
-            <div class="particle"></div>
-            <div class="particle"></div>
-            <div class="particle"></div>
-            <div class="particle"></div>
-        </div>
-        
-        <div class="relative z-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-20 pb-24 lg:pt-28 lg:pb-32">
-            <div class="max-w-3xl">
-                <h1 class="heading-display text-4xl sm:text-5xl lg:text-7xl font-bold text-white mb-6 leading-tight">
-                    Tomorrow <span class="text-transparent bg-clip-text bg-gradient-to-r from-green-300 to-blue-300">Begins Here</span>
-                </h1>
-                <p class="text-lg sm:text-xl text-slate-100 mb-8 leading-relaxed font-light max-w-2xl">
-                    When built thoughtfully in rural areas, data centers represent one of the most significant economic and technological opportunities a community can receive. We know that questions and concerns about new development are natural. That is why this site exists: to answer them honestly, and to empower you with the facts about what this historic investment means for our future.
-                </p>
-                
-                <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-6">
-                    <a href="/advancing-mankind" class="inline-flex justify-center items-center px-8 py-4 border border-transparent text-base font-bold rounded-md shadow-lg text-tech-blue bg-white hover:bg-slate-50 transition-all duration-300 hover:scale-105">
-                        Discover the Future
-                    </a>
-                    <a href="/myth-vs-reality" class="inline-flex justify-center items-center px-8 py-4 border border-white/30 text-base font-bold rounded-md shadow-sm text-white bg-white/10 hover:bg-white/20 backdrop-blur-sm transition-all duration-300">
-                        Read the Facts
-                    </a>
+    <!-- Hero Section: Airy Light & Ice-Blue Architectural Split -->
+    <section class="ice-atmosphere border-b border-slate-200/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-12 pb-16 lg:pt-20 lg:pb-20">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+                <!-- Editorial Copy Column -->
+                <div class="lg:col-span-7">
+                    <div class="flex items-center gap-3 mb-6">
+                        <span class="w-8 h-px bg-tech-blue"></span>
+                        <p class="eyebrow">Bastrop County &amp; Rural Texas · Fact-Based Resource</p>
+                    </div>
+
+                    <h1 class="heading-display text-5xl sm:text-6xl lg:text-[4.35rem] text-ink mb-6">
+                        Tomorrow <em class="italic text-tech-blue">Begins Here</em>
+                    </h1>
+
+                    <p class="text-lg sm:text-[1.15rem] text-slate-600 mb-9 leading-relaxed max-w-2xl font-normal">
+                        When built thoughtfully in rural areas, data centers represent one of the most significant economic and technological opportunities a community can receive. Questions and concerns about new development are natural—this site exists to answer them honestly with verifiable facts.
+                    </p>
+
+                    <div class="flex flex-col sm:flex-row sm:items-center gap-3.5">
+                        <a href="/advancing-mankind" class="group inline-flex justify-center items-center gap-2 px-6 py-3.5 text-sm font-semibold rounded-lg text-white bg-ink hover:bg-tech-blue transition-colors duration-200">
+                            Discover the Future
+                            <svg class="w-4 h-4 text-ice group-hover:translate-x-0.5 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                            </svg>
+                        </a>
+                        <a href="/myth-vs-reality" class="inline-flex justify-center items-center gap-2 px-6 py-3.5 text-sm font-semibold rounded-lg text-ink bg-white border border-slate-300 hover:border-tech-blue/50 hover:bg-ice-soft transition-colors duration-200">
+                            Read the Facts
+                        </a>
+                        <a href="/interactive" class="inline-flex justify-center sm:justify-start items-center gap-1.5 px-3 py-2 text-sm font-medium text-slate-600 hover:text-tech-blue transition-colors">
+                            Interactive Simulators
+                            <span aria-hidden="true">→</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Framed Landscape Photography Column -->
+                <div class="lg:col-span-5">
+                    <div class="bg-white rounded-2xl border border-slate-200/90 shadow-[0_24px_60px_-28px_rgba(20,24,31,0.22)] overflow-hidden">
+                        <div class="relative aspect-[4/3] overflow-hidden bg-slate-100">
+                            <img
+                                src="/images/hero-bg.png"
+                                alt="Sunlit Lost Pines landscape in rural Bastrop County, Texas"
+                                class="w-full h-full object-cover"
+                                loading="eager"
+                                fetchpriority="high"
+                            />
+                        </div>
+                        <div class="px-5 py-3.5 bg-white border-t border-slate-200/70 flex items-center justify-between gap-4">
+                            <div>
+                                <p class="text-xs font-semibold text-ink">Lost Pines Region, Texas</p>
+                                <p class="text-[0.72rem] text-slate-500">Infrastructure, local schools &amp; community growth</p>
+                            </div>
+                            <a href="/fact-sheet" class="font-mono text-[0.68rem] uppercase tracking-[0.12em] text-tech-blue hover:text-ink font-medium whitespace-nowrap transition-colors">
+                                Fact Sheet →
+                            </a>
+                        </div>
+                    </div>
                 </div>
             </div>
-        </div>
-        
-        <div class="absolute bottom-0 w-full z-20">
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 120" class="w-full h-auto text-slate-50">
-                <path fill="currentColor" fill-opacity="1" d="M0,64L80,69.3C160,75,320,85,480,74.7C640,64,800,32,960,26.7C1120,21,1280,43,1360,53.3L1440,64L1440,120L1360,120C1280,120,1120,120,960,120C800,120,640,120,480,120C320,120,160,120,80,120L0,120Z"></path>
-            </svg>
         </div>
     </section>
-    
-    <!-- Quick Intro -->
-    <section class="py-20 bg-slate-50">
+
+    <!-- Verified Proof Bar (Directly Below the Fold) -->
+    <section class="bg-white border-b border-slate-200/80" aria-label="Key verified data center facts">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-3xl mx-auto mb-16 reveal">
-                <h2 class="heading-display text-3xl font-bold text-slate-900 sm:text-4xl mb-4">Empowering the Modern World</h2>
-                <p class="text-lg text-slate-600">The infrastructure of tomorrow is taking root today. Explore how data centers are transforming our lives and driving unprecedented progress.</p>
+            <div class="grid grid-cols-2 lg:grid-cols-4 divide-y sm:divide-y-0 lg:divide-x divide-slate-200/80">
+                {proofStats.map((stat, idx) => (
+                    <div class={`py-6 sm:py-7 ${idx === 0 ? 'lg:pr-6' : idx === proofStats.length - 1 ? 'lg:pl-6' : 'lg:px-6'} ${idx % 2 === 1 ? 'pl-4 sm:pl-6 lg:pl-6' : 'pr-4 sm:pr-6'}`}>
+                        <p class="font-mono text-2xl sm:text-[1.75rem] font-semibold tracking-tight text-ink tabular-nums">
+                            {stat.value}
+                        </p>
+                        <p class="text-sm font-medium text-slate-800 mt-1.5 leading-snug">
+                            {stat.label}
+                        </p>
+                        <p class="text-xs text-slate-500 mt-1 leading-snug">
+                            {stat.detail}
+                        </p>
+                    </div>
+                ))}
             </div>
-            
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 reveal-stagger">
-                <div class="bg-white rounded-2xl p-8 border border-slate-100 shadow-sm card-glow hover:-translate-y-1 transition-all duration-300">
-                    <div class="w-14 h-14 bg-tech-blue/10 rounded-xl flex items-center justify-center mb-6 text-tech-blue">
-                        <svg class="w-7 h-7" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 12h14M5 12a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v4a2 2 0 01-2 2M5 12a2 2 0 00-2 2v4a2 2 0 002 2h14a2 2 0 002-2v-4a2 2 0 00-2-2m-2-4h.01M17 16h.01" />
-                        </svg>
-                    </div>
-                    <h3 class="text-xl font-bold text-slate-900 mb-3">The Engine of Progress</h3>
-                    <p class="text-slate-600 mb-6">Data centers are the essential foundation of the 21st century, powering everything from healthcare to artificial intelligence.</p>
-                    <a href="/what-is-a-data-center" class="text-tech-blue font-semibold flex items-center group">
-                        Learn the Basics
-                        <svg class="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
-                        </svg>
-                    </a>
+        </div>
+    </section>
+
+    <!-- Core Pillars: Numbered Architectural Grid -->
+    <section class="py-20 lg:py-24 bg-canvas">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-end mb-14 reveal">
+                <div class="lg:col-span-7">
+                    <p class="eyebrow mb-3">Start Here</p>
+                    <h2 class="heading-display text-3xl sm:text-4xl lg:text-[2.75rem] text-ink">
+                        Empowering the Modern World
+                    </h2>
                 </div>
-                
-                <div class="bg-white rounded-2xl p-8 border border-slate-100 shadow-sm card-glow hover:-translate-y-1 transition-all duration-300">
-                    <div class="w-14 h-14 bg-pine-green/10 rounded-xl flex items-center justify-center mb-6 text-pine-green">
-                        <svg class="w-7 h-7" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
-                        </svg>
-                    </div>
-                    <h3 class="text-xl font-bold text-slate-900 mb-3">Myth vs. Reality</h3>
-                    <p class="text-slate-600 mb-6">Get the honest, verifiable facts about water usage and power grid impacts. The truth might surprise you.</p>
-                    <a href="/myth-vs-reality" class="text-pine-green font-semibold flex items-center group">
-                        See the Facts
-                        <svg class="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
-                        </svg>
-                    </a>
+                <div class="lg:col-span-5">
+                    <p class="text-base text-slate-600 leading-relaxed">
+                        The infrastructure of tomorrow is taking root today. Explore the fundamentals, inspect the numbers, and see what thoughtful development means locally.
+                    </p>
                 </div>
-                
-                <div class="bg-white rounded-2xl p-8 border border-slate-100 shadow-sm card-glow hover:-translate-y-1 transition-all duration-300">
-                    <div class="w-14 h-14 bg-amber-500/10 rounded-xl flex items-center justify-center mb-6 text-amber-600">
-                        <svg class="w-7 h-7" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
-                        </svg>
-                    </div>
-                    <h3 class="text-xl font-bold text-slate-900 mb-3">Local Opportunity</h3>
-                    <p class="text-slate-600 mb-6">Discover how the Bastrop County boom is creating generational wealth, fully funded schools, and vast new careers.</p>
-                    <a href="/bastrop-county-story" class="text-amber-600 font-semibold flex items-center group">
-                        Explore Our Future
-                        <svg class="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
-                        </svg>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 reveal-stagger">
+                {pillars.map((pillar) => (
+                    <a href={pillar.href} class="group surface-card rounded-2xl p-8 flex flex-col justify-between hover:-translate-y-0.5">
+                        <div>
+                            <div class="flex items-center justify-between pb-5 mb-6 border-b border-slate-100">
+                                <span class="font-mono text-xs font-medium text-tech-blue bg-ice-soft border border-ice-border/70 px-2.5 py-1 rounded-md">
+                                    {pillar.index}
+                                </span>
+                                <span class="font-mono text-[0.68rem] uppercase tracking-[0.14em] text-slate-400">
+                                    {pillar.tag}
+                                </span>
+                            </div>
+                            <h3 class="heading-display text-2xl text-ink mb-3 group-hover:text-tech-blue transition-colors">
+                                {pillar.title}
+                            </h3>
+                            <p class="text-sm sm:text-[0.95rem] text-slate-600 leading-relaxed mb-8">
+                                {pillar.description}
+                            </p>
+                        </div>
+                        <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-sm font-semibold text-ink group-hover:text-tech-blue transition-colors">
+                            <span>{pillar.cta}</span>
+                            <svg class="w-4 h-4 text-slate-400 group-hover:text-tech-blue group-hover:translate-x-1 transition-all" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                            </svg>
+                        </div>
                     </a>
-                </div>
+                ))}
             </div>
         </div>
     </section>
@@ -157,120 +229,136 @@ const schema = {
     <!-- 100 Everyday Moments Section -->
     <DataCenter100Things />
 
-    <!-- Featured Articles -->
-    <section class="py-20 bg-white">
+    <!-- Featured Analysis: Asymmetric Editorial Publication Grid -->
+    <section class="py-20 lg:py-24 bg-white border-y border-slate-200/80">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center mb-12 reveal">
-                <span class="inline-block bg-red-500/10 text-red-600 text-xs font-bold uppercase tracking-widest px-4 py-1.5 rounded-full border border-red-200 mb-4">Latest Research & Fact-Checks</span>
-                <h2 class="heading-display text-3xl font-bold text-slate-900 sm:text-4xl">Featured Analysis</h2>
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12 reveal">
+                <div>
+                    <p class="eyebrow mb-3">Latest Research &amp; Fact-Checks</p>
+                    <h2 class="heading-display text-3xl sm:text-4xl lg:text-[2.75rem] text-ink">
+                        Featured Analysis
+                    </h2>
+                </div>
+                <a href="/updates" class="inline-flex items-center gap-2 text-sm font-semibold text-ink hover:text-tech-blue transition-colors">
+                    View all research &amp; updates
+                    <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                    </svg>
+                </a>
             </div>
-            
-            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 max-w-7xl mx-auto reveal-stagger">
-                <!-- Card 1: OpenAI PRC-Linked Influence Operations -->
-                <a href="https://openai.com/index/prc-linked-influence-operations-ai-debates/" target="_blank" rel="noopener noreferrer" class="no-external-icon group block bg-slate-900 rounded-[2rem] overflow-hidden shadow-xl hover:shadow-2xl card-glow transition-all duration-500 hover:-translate-y-1 relative h-full flex flex-col justify-between">
-                    <div class="absolute inset-0 bg-gradient-to-br from-amber-950/70 to-slate-950/90 z-10"></div>
-                    <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?q=80&w=2670&auto=format&fit=crop')] bg-cover bg-center opacity-20 group-hover:scale-105 transition-transform duration-700"></div>
-                    
-                    <div class="relative z-20 p-8 sm:p-10 flex flex-col justify-between h-full flex-grow">
-                        <div>
-                            <div class="flex items-center gap-3 mb-4">
-                                <span class="inline-block bg-amber-500/20 text-amber-300 text-xs font-bold uppercase tracking-widest px-3 py-1 rounded-full border border-amber-400/30">National Security</span>
-                                <span class="inline-block bg-red-500/20 text-red-300 text-xs font-bold uppercase tracking-widest px-3 py-1 rounded-full border border-red-400/30">NEW</span>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-7 items-stretch reveal-stagger">
+                <!-- Lead Editorial Feature (7 cols) -->
+                <a
+                    href="https://openai.com/index/prc-linked-influence-operations-ai-debates/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="no-external-icon group lg:col-span-7 surface-card rounded-2xl overflow-hidden flex flex-col justify-between bg-canvas"
+                >
+                    <div>
+                        <div class="relative h-56 sm:h-64 overflow-hidden bg-ink">
+                            <img
+                                src="/images/story/story_america.png"
+                                alt="Modern American data center campus powered by wind and solar energy"
+                                class="w-full h-full object-cover opacity-90 group-hover:scale-[1.03] transition-transform duration-500"
+                                loading="lazy"
+                            />
+                            <div class="absolute inset-0 bg-gradient-to-t from-ink/70 via-ink/20 to-transparent"></div>
+                            <div class="absolute bottom-4 left-6 right-6 flex items-center justify-between text-xs font-mono text-white/90">
+                                <span class="bg-ink/80 backdrop-blur-sm border border-white/15 px-2.5 py-1 rounded text-ice uppercase tracking-wider">
+                                    National Security · Lead Report
+                                </span>
+                                <span class="text-white/75">openai.com ↗</span>
                             </div>
-                            <h3 class="text-xl sm:text-2xl font-bold text-white mb-4 tracking-tight group-hover:text-amber-200 transition-colors">OpenAI: PRC-Linked Influence Operations Are Targeting AI Debates in the U.S.</h3>
-                            <p class="text-slate-300 leading-relaxed mb-6 font-light text-sm">OpenAI's own threat report reveals two Chinese-linked operations — "Data Center Bandwagon" and "Tech and Tariffs" — that used ChatGPT to generate anti–data center propaganda and manufacture domestic outrage against American AI infrastructure.</p>
                         </div>
-                        <div>
-                            <div class="flex items-center gap-4 text-xs text-slate-400 mb-4">
-                                <span>Jun 2026</span>
-                                <span class="w-1 h-1 bg-slate-600 rounded-full"></span>
-                                <span>OpenAI Threat Report</span>
-                                <span class="w-1 h-1 bg-slate-600 rounded-full"></span>
-                                <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" /></svg>
-                                <span>openai.com</span>
+
+                        <div class="p-7 sm:p-9">
+                            <div class="flex items-center gap-3 font-mono text-xs text-slate-500 mb-3">
+                                <span>JUN 2026</span>
+                                <span class="text-slate-300">/</span>
+                                <span>OPENAI THREAT REPORT</span>
                             </div>
-                            <span class="inline-flex items-center text-white text-sm font-semibold group-hover:translate-x-1 transition-transform">
-                                Read Full Report
-                                <svg class="w-4 h-4 ml-1.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" /></svg>
-                            </span>
+                            <h3 class="heading-display text-2xl sm:text-[1.85rem] text-ink mb-4 group-hover:text-tech-blue transition-colors leading-snug">
+                                OpenAI: PRC-Linked Influence Operations Are Targeting AI Debates in the U.S.
+                            </h3>
+                            <p class="text-slate-600 leading-relaxed text-sm sm:text-base">
+                                OpenAI's own threat report reveals two Chinese-linked operations—"Data Center Bandwagon" and "Tech and Tariffs"—that used ChatGPT to generate anti–data center propaganda and manufacture domestic outrage against American AI infrastructure.
+                            </p>
                         </div>
+                    </div>
+
+                    <div class="px-7 sm:px-9 py-5 border-t border-slate-200/80 bg-white flex items-center justify-between text-sm font-semibold text-ink group-hover:text-tech-blue transition-colors">
+                        <span>Read Full Report</span>
+                        <svg class="w-4 h-4 text-slate-400 group-hover:text-tech-blue group-hover:translate-x-1 transition-all" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                        </svg>
                     </div>
                 </a>
 
-                <!-- Card 2: Inside the Data Center Backlash -->
-                <a href="/data-center-backlash" class="group block bg-slate-900 rounded-[2rem] overflow-hidden shadow-xl hover:shadow-2xl card-glow transition-all duration-500 hover:-translate-y-1 relative h-full flex flex-col justify-between">
-                    <div class="absolute inset-0 bg-gradient-to-br from-red-950/70 to-slate-950/90 z-10"></div>
-                    <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1544085311-11a028465b03?q=80&w=2669&auto=format&fit=crop')] bg-cover bg-center opacity-25 group-hover:scale-105 transition-transform duration-700"></div>
-                    
-                    <div class="relative z-20 p-8 sm:p-10 flex flex-col justify-between h-full flex-grow">
+                <!-- Stacked Editorial List (5 cols) -->
+                <div class="lg:col-span-5 bg-white border border-slate-200/90 rounded-2xl divide-y divide-slate-200/80 flex flex-col justify-between overflow-hidden">
+                    <!-- Item 2: Inside the Data Center Backlash -->
+                    <a href="/data-center-backlash" class="group p-6 sm:p-7 hover:bg-ice-soft/50 transition-colors flex flex-col justify-between flex-1">
                         <div>
-                            <span class="inline-block bg-red-500/20 text-red-300 text-xs font-bold uppercase tracking-widest px-3 py-1 rounded-full border border-red-400/30 mb-4">Deep Analysis</span>
-                            <h3 class="text-xl sm:text-2xl font-bold text-white mb-4 tracking-tight group-hover:text-red-200 transition-colors">Inside the Data Center Backlash: Anatomy of an Organized Opposition</h3>
-                            <p class="text-slate-300 leading-relaxed mb-6 font-light text-sm">A movement that went from background noise to national flashpoint. $85 billion in canceled projects, a 30-point polling collapse, and the funding architecture behind it all.</p>
-                        </div>
-                        <div>
-                            <div class="flex items-center gap-4 text-xs text-slate-400 mb-4">
-                                <span>May 7, 2026</span>
-                                <span class="w-1 h-1 bg-slate-600 rounded-full"></span>
-                                <span>25 min read</span>
+                            <div class="flex items-center justify-between gap-2 font-mono text-[0.7rem] uppercase tracking-[0.12em] text-slate-500 mb-2.5">
+                                <span class="text-tech-blue font-medium">Deep Analysis</span>
+                                <span>May 7, 2026 · 25 min</span>
                             </div>
-                            <span class="inline-flex items-center text-white text-sm font-semibold group-hover:translate-x-1 transition-transform">
-                                Read Article
-                                <svg class="w-4 h-4 ml-1.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" /></svg>
-                            </span>
+                            <h3 class="text-lg font-semibold text-ink group-hover:text-tech-blue transition-colors leading-snug mb-2">
+                                Inside the Data Center Backlash: Anatomy of an Organized Opposition
+                            </h3>
+                            <p class="text-sm text-slate-600 leading-relaxed">
+                                $85 billion in canceled projects, a 30-point polling shift, and the national funding architecture behind it.
+                            </p>
                         </div>
-                    </div>
-                </a>
+                        <span class="mt-4 inline-flex items-center gap-1.5 text-xs font-semibold text-ink group-hover:text-tech-blue transition-colors">
+                            Read Article <span class="group-hover:translate-x-0.5 transition-transform">→</span>
+                        </span>
+                    </a>
 
-                <!-- Card 3: Refuting EHP "The Dangers of Data Centers" -->
-                <a href="/refuting-ehp-dangers-of-data-centers" class="group block bg-slate-900 rounded-[2rem] overflow-hidden shadow-xl hover:shadow-2xl card-glow transition-all duration-500 hover:-translate-y-1 relative h-full flex flex-col justify-between">
-                    <div class="absolute inset-0 bg-gradient-to-br from-emerald-950/70 to-slate-950/90 z-10"></div>
-                    <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=2672&auto=format&fit=crop')] bg-cover bg-center opacity-25 group-hover:scale-105 transition-transform duration-700"></div>
-                    
-                    <div class="relative z-20 p-8 sm:p-10 flex flex-col justify-between h-full flex-grow">
+                    <!-- Item 3: Refuting EHP -->
+                    <a href="/refuting-ehp-dangers-of-data-centers" class="group p-6 sm:p-7 hover:bg-ice-soft/50 transition-colors flex flex-col justify-between flex-1">
                         <div>
-                            <span class="inline-block bg-emerald-500/20 text-emerald-300 text-xs font-bold uppercase tracking-widest px-3 py-1 rounded-full border border-emerald-400/30 mb-4">Point-by-Point Fact-Check</span>
-                            <h3 class="text-xl sm:text-2xl font-bold text-white mb-4 tracking-tight group-hover:text-emerald-200 transition-colors">Refuting EHP's "The Dangers of Data Centers"</h3>
-                            <p class="text-slate-300 leading-relaxed mb-6 font-light text-sm">Separating Pennsylvania-centric rate projections and old evaporative water figures from the modern realities of Texas Senate Bill 6 and air-cooled closed-loop infrastructure.</p>
-                        </div>
-                        <div>
-                            <div class="flex items-center gap-4 text-xs text-slate-400 mb-4">
-                                <span>May 21, 2026</span>
-                                <span class="w-1 h-1 bg-slate-600 rounded-full"></span>
-                                <span>12 min read</span>
+                            <div class="flex items-center justify-between gap-2 font-mono text-[0.7rem] uppercase tracking-[0.12em] text-slate-500 mb-2.5">
+                                <span class="text-pine-green font-medium">Fact-Check</span>
+                                <span>May 21, 2026 · 12 min</span>
                             </div>
-                            <span class="inline-flex items-center text-white text-sm font-semibold group-hover:translate-x-1 transition-transform">
-                                Read Article
-                                <svg class="w-4 h-4 ml-1.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" /></svg>
-                            </span>
+                            <h3 class="text-lg font-semibold text-ink group-hover:text-tech-blue transition-colors leading-snug mb-2">
+                                Refuting EHP's "The Dangers of Data Centers"
+                            </h3>
+                            <p class="text-sm text-slate-600 leading-relaxed">
+                                Separating outdated Pennsylvania rate projections and evaporative water figures from Texas Senate Bill 6 and closed-loop cooling.
+                            </p>
                         </div>
-                    </div>
-                </a>
+                        <span class="mt-4 inline-flex items-center gap-1.5 text-xs font-semibold text-ink group-hover:text-tech-blue transition-colors">
+                            Read Fact-Check <span class="group-hover:translate-x-0.5 transition-transform">→</span>
+                        </span>
+                    </a>
 
-                <!-- Card 4: West Texas Data Center Project Horizon -->
-                <a href="https://www.forbes.com/sites/davidblackmon/2026/06/02/west-texas-data-center-project-addresses-activist-concerns-head-on/" target="_blank" rel="noopener noreferrer" class="no-external-icon group block bg-slate-900 rounded-[2rem] overflow-hidden shadow-xl hover:shadow-2xl card-glow transition-all duration-500 hover:-translate-y-1 relative h-full flex flex-col justify-between">
-                    <div class="absolute inset-0 bg-gradient-to-br from-blue-950/70 to-slate-950/90 z-10"></div>
-                    <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?q=80&w=2672&auto=format&fit=crop')] bg-cover bg-center opacity-25 group-hover:scale-105 transition-transform duration-700"></div>
-                    
-                    <div class="relative z-20 p-8 sm:p-10 flex flex-col justify-between h-full flex-grow">
+                    <!-- Item 4: West Texas Project Horizon -->
+                    <a
+                        href="https://www.forbes.com/sites/davidblackmon/2026/06/02/west-texas-data-center-project-addresses-activist-concerns-head-on/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="no-external-icon group p-6 sm:p-7 hover:bg-ice-soft/50 transition-colors flex flex-col justify-between flex-1"
+                    >
                         <div>
-                            <span class="inline-block bg-tech-blue/20 text-blue-300 text-xs font-bold uppercase tracking-widest px-3 py-1 rounded-full border border-tech-blue/40 mb-4">Case Study Spotlight</span>
-                            <h3 class="text-xl sm:text-2xl font-bold text-white mb-4 tracking-tight group-hover:text-blue-200 transition-colors">West Texas Data Center Project Horizon</h3>
-                            <p class="text-slate-300 leading-relaxed mb-6 font-light text-sm">How Poolside Infrastructure's 1.2 GW Project Horizon near Fort Stockton solves grid and water constraints through behind-the-meter generation and closed-loop liquid-to-chip cooling.</p>
-                        </div>
-                        <div>
-                            <div class="flex items-center gap-4 text-xs text-slate-400 mb-4">
-                                <span>Jun 2, 2026</span>
-                                <span class="w-1 h-1 bg-slate-600 rounded-full"></span>
-                                <span>8 min read</span>
+                            <div class="flex items-center justify-between gap-2 font-mono text-[0.7rem] uppercase tracking-[0.12em] text-slate-500 mb-2.5">
+                                <span class="text-tech-blue font-medium">Case Study · Forbes ↗</span>
+                                <span>Jun 2, 2026 · 8 min</span>
                             </div>
-                            <span class="inline-flex items-center text-white text-sm font-semibold group-hover:translate-x-1 transition-transform">
-                                Read Article
-                                <svg class="w-4 h-4 ml-1.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" /></svg>
-                            </span>
+                            <h3 class="text-lg font-semibold text-ink group-hover:text-tech-blue transition-colors leading-snug mb-2">
+                                West Texas Data Center Project Horizon
+                            </h3>
+                            <p class="text-sm text-slate-600 leading-relaxed">
+                                How Poolside Infrastructure's 1.2 GW campus near Fort Stockton solves grid and water constraints with behind-the-meter generation and closed-loop cooling.
+                            </p>
                         </div>
-                    </div>
-                </a>
+                        <span class="mt-4 inline-flex items-center gap-1.5 text-xs font-semibold text-ink group-hover:text-tech-blue transition-colors">
+                            Read Case Study <span class="group-hover:translate-x-0.5 transition-transform">↗</span>
+                        </span>
+                    </a>
+                </div>
             </div>
         </div>
     </section>
@@ -279,8 +367,8 @@ const schema = {
     <YouTubeReels />
 
     <!-- Join The Coalition Section -->
-    <section class="py-20 bg-white relative">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+    <section class="py-20 lg:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
             <LeadCaptureForm />
         </div>
     </section>
